@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dedmuzey.github.io/Hata-of-Creations/sitemap.xml

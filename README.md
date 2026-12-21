@@ -43,3 +43,10 @@ Email contact controls update: address pills have project colors, Gmail compose 
 - Скриншоты хранятся в `assets/dedclicker/screenshots/`, поэтому для их показа не нужны внешние ссылки Google Drive.
 
 Game icons: `assets/game-icons/dedclicker.png` (Ded Clicker) and `assets/game-icons/sandmode.png` (SandMode). Screenshot galleries remain in their original folders.
+
+
+## История создания Ded Clicker
+
+- В карточку Ded Clicker добавлена раскрывающаяся хронология разработки: от первых версий Pocket Code (2025) до Godot Engine, публикации и переиздания в RuStore (2026).
+- История присутствует в исходном HTML, размечена семантическими заголовками и дополнена структурированными данными Schema.org Article.
+- Добавлены `robots.txt` и `sitemap.xml` для указания поисковым системам адреса сайта и карты сайта. Для ускорения переобхода можно отправить sitemap в Google Search Console.
